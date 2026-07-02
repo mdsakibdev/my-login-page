@@ -1,0 +1,167 @@
+
+/* rgba(255,255,255,1);     /* পুরো সাদা */
+/* rgba(255,255,255,0.8);   /* অনেক বেশি visible */
+/* rgba(255,255,255,0.5);   মাঝারি transparent */
+/* rgba(255,255,255,0.2);   হালকা transparent */
+/* rgba(255,255,255,0.08);  খুব হালকা glass effect */ 
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/* পুরো page */
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+
+  /* এখানে তুমি নিজের background image বসাবে */
+  background: url("image6.jpg") no-repeat center center/cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Login Box */
+.login-box {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  color: #fff;
+
+  /* Glassmorphism effect */
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  /* এই 2 টা blur এর জন্য সবচেয়ে important */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  /* shadow */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* Heading */
+.login-box h1 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Input box */
+.input-box {
+  position: relative;
+  width: 100%;
+  height: 55px;
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  outline: none;
+  border-radius: 40px;
+  padding: 0 45px 0 20px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.input-box input::placeholder {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Input icon */
+.input-box i {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 16px;
+}
+
+/* Remember + forgot */
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 22px;
+  font-size: 14px;
+}
+
+.remember-forgot label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+}
+
+.remember-forgot input {
+  accent-color: #fff;
+  cursor: pointer;
+}
+
+.remember-forgot a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  height: 50px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  background: #fff;
+  color: #333;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  background: #f1f1f1;
+}
+
+/* Register link */
+.register-link {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.register-link a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
